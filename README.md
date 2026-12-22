@@ -444,6 +444,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Provides real-time translation of text, documents, and content between multiple languages.
 
 - <img src="https://laratranslate.com/favicon.ico" height="14"/> [Lara](https://github.com/translated/lara-mcp)<sup><sup>⭐</sup></sup> - MCP Server for Lara Translate API, enabling powerful translation capabilities with support for language detection and context-aware translations
+- <img src="https://sakyti.com/favicon.ico" height="14"/> [Sakyti](https://github.com/sakyti-app/cli)<sup><sup>⭐</sup></sup> - Official stdio MCP server and CLI for [Sakyti](https://sakyti.com/agents) game and software localization (JSON, XML, XLIFF, PO, CSV, XLSX, `.strings`, SRT, ZIP) with runtime placeholder verification, per-project terminology and voice memory, codebase-informed clarification answering, and delta patch updates
 
 <br />
 
